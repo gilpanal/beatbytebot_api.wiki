@@ -1,1 +1,7 @@
-Welcome to the bunchofsongs_api wiki!
+To understand the fully scope of this project you would also need to check:
+
+- https://github.com/gilpanal/bunchofsongs_bot
+
+- https://github.com/gilpanal/bunchofsongs
+
+The purpose of the three components is to create an ecosystem for musicians and other people interested in audio to share their work in a free way, bringing the power of bots and real time communication, the ease and universal integration of an API for any client and the  accesibility and greatful experience of a cross-platform Web App.
