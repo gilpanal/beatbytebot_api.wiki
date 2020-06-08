@@ -3,7 +3,7 @@ https://medium.com/mehak-vohra/using-graphql-to-query-your-firebase-realtime-dat
 
 Follow the steps mentioned at "Start Mapping Through Your JSON Object" section to get the necessary parameters for the `config.js` file. 
 
-Despite the Firebase setup is not the proper one, it is enough by now for the demonstration process, as in the future the database will change to a non proprietary software, as MongoDB or similar NoSQL alternative.
+Despite the Firebase setup is not the proper one, it is enough by now for the demonstration process, as in the future the database will change to a non proprietary software, like MongoDB or similar NoSQL alternative.
 
 
 
