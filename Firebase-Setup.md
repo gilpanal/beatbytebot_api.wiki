@@ -7,7 +7,9 @@ Despite the Firebase setup is not the proper one, it is enough by now for the de
 
 Reference: https://firebase.google.com/docs/database/web/start?authuser=0
 
-NOTE: a right implementation of the Firebase Realtime DB https://github.com/gilpanal/bunchofsongs_bot/wiki/Firebase-Setup
+NOTES: 
+- Comment: https://medium.com/@CodingDoug/a-couple-things-for-folks-to-note-about-the-solution-presented-here-9090fcb773ea
+- Right implementation of the Firebase Realtime DB https://github.com/gilpanal/bunchofsongs_bot/wiki/Firebase-Setup
 
 
 
