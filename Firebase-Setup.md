@@ -5,6 +5,11 @@ Follow the steps mentioned at **Start Mapping Through Your JSON Object** section
 
 Despite the Firebase setup is not the proper one, it is enough by now for the demonstration process, as in the future the database will change to a non proprietary software, like MongoDB or similar NoSQL alternative.
 
+Reference: https://firebase.google.com/docs/database/web/start?authuser=0
+
+NOTE: a right implementation of the Firebase Realtime DB https://github.com/gilpanal/bunchofsongs_bot/wiki/Firebase-Setup
+
+
 
 
 
