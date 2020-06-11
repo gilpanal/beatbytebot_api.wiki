@@ -3,7 +3,7 @@ https://medium.com/mehak-vohra/using-graphql-to-query-your-firebase-realtime-dat
 
 Follow the steps mentioned at **Start Mapping Through Your JSON Object** section to get the necessary parameters for the `config.js` file. Reference: https://firebase.google.com/docs/database/web/start?authuser=0
 
-To collect the right information related to Firebase for `account_dev.js` check: https://github.com/gilpanal/bunchofsongs_bot/wiki/Firebase-Setup
+To collect the right information related to Firebase for `account_dev.js` check: https://github.com/gilpanal/beatbytebot/wiki/Firebase-Setup
 
 NOTES: 
 - Comment: https://medium.com/@CodingDoug/a-couple-things-for-folks-to-note-about-the-solution-presented-here-9090fcb773ea
