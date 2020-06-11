@@ -3,7 +3,7 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 
 #### Standard commands for the first time:
 
->     $ cd bunchofsongs_api
+>     $ cd beatbytebot_api
 >     $ heroku login
 >     $ mkdir heroku (if this folder it's not created)
 >     $ cd heroku
@@ -12,7 +12,7 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 >     Create `Procfile` file if it's not created with the following: `web: node src/api.js`
 
 #### Commands in a normal flow
->     $ cd bunchofsongs_api
+>     $ cd beatbytebot_api
 >     $ cd heroku
 >     $ heroku login
 >     $ git pull heroku master
