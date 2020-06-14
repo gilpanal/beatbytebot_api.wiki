@@ -5,15 +5,15 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 
 >     $ cd beatbytebot_api
 >     $ heroku login
->     $ mkdir heroku_dev (if this folder it's not created)
->     $ cd heroku_dev
+>     $ mkdir heroku_stage (if this folder it's not created)
+>     $ cd heroku_stage
 >     $ heroku git:clone -a "herokureponame" (or `heroku create`)
 >
 >     Create `Procfile` file if it's not created with the following: `web: node src/api.js`
 
 #### Commands in a normal flow
 >     $ cd beatbytebot_api
->     $ cd heroku_dev
+>     $ cd heroku_stage
 >     $ heroku login
 >     $ git pull heroku master
 
